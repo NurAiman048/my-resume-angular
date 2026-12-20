@@ -1,1 +1,292 @@
-/* You can add global styles to this file, and also import other style files */
+
+/* ========================================
+   GENERAL SETTINGS
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #081525;
+    color: #EAF2FA;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+
+/* ========================================
+   HEADER
+======================================== */
+
+header {
+    background-color: #06111F;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+header h1 {
+    font-size: 44px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 17px;
+    color: #D6E4F0;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+
+/* ========================================
+   NAVIGATION
+======================================== */
+
+nav {
+    background-color: #122A45;
+    text-align: center;
+    padding: 18px;
+    border-bottom: 1px solid #294663;
+}
+
+nav a {
+    display: inline-block;
+    color: #FFFFFF;
+    text-decoration: none;
+    margin: 0 22px;
+    font-size: 16px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #60C5FF;
+}
+
+
+/* ========================================
+   MAIN CONTENT
+======================================== */
+
+main {
+    max-width: 950px;
+    margin: 45px auto;
+    padding: 0 20px;
+}
+
+
+/* ========================================
+   CONTENT SECTIONS
+======================================== */
+
+section {
+    background-color: #142B45;
+    color: #EAF2FA;
+    padding: 35px;
+    margin-bottom: 28px;
+    border-radius: 14px;
+    border: 1px solid #294663;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+section h2 {
+    color: #60C5FF;
+    font-size: 25px;
+    font-weight: 800;
+    margin-bottom: 18px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #327DB5;
+}
+
+section h3 {
+    color: #FFFFFF;
+    margin-bottom: 8px;
+}
+
+section p {
+    color: #D5E2EF;
+    font-size: 16px;
+    margin-bottom: 14px;
+}
+
+section ul,
+section ol {
+    padding-left: 25px;
+}
+
+section li {
+    color: #D5E2EF;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+section strong {
+    color: #FFFFFF;
+}
+
+
+/* ========================================
+   PROFILE IMAGE
+======================================== */
+
+section img {
+    display: block;
+    width: 165px;
+    height: 165px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #D6E4F0;
+    margin: 20px auto;
+}
+
+
+/* ========================================
+   HOME PAGE PROFILE LAYOUT
+======================================== */
+
+.profile-section {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 45px;
+}
+
+.profile-image {
+    flex: 0 0 200px;
+}
+
+.profile-image img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 5px solid #327DB5;
+}
+
+.profile-intro {
+    flex: 1;
+}
+
+.profile-intro h2 {
+    border-bottom: none;
+    font-size: 30px;
+}
+
+
+/* ========================================
+   PROFILE BUTTON
+======================================== */
+
+.profile-button {
+    display: inline-block;
+    background-color: #1677B8;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    margin-top: 15px;
+    font-weight: 700;
+}
+
+.profile-button:hover {
+    background-color: #2396DC;
+    color: #FFFFFF;
+}
+
+
+/* ========================================
+   HOBBIES AND CONTACT CARDS
+======================================== */
+
+.hobby-card,
+.contact-card {
+    border-left: 5px solid #145DA0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hobby-card:hover,
+.contact-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.contact-card p {
+    margin-bottom: 18px;
+}
+
+.contact-card strong {
+    color: #FFFFFF;
+}
+
+
+/* ========================================
+   LINKS
+======================================== */
+
+a {
+    color: #60C5FF;
+    font-weight: 600;
+}
+
+a:hover {
+    color: #A5DCFF;
+}
+
+
+/* ========================================
+   FOOTER
+======================================== */
+
+footer {
+    background-color: #06111F;
+    color: #D5E2EF;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+    font-size: 15px;
+}
+
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 650px) {
+
+    header {
+        padding: 45px 15px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        margin: 5px 9px;
+    }
+
+    main {
+        margin: 25px auto;
+        padding: 0 12px;
+    }
+
+    section {
+        padding: 22px;
+    }
+
+    .profile-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px;
+    }
+
+    .profile-image {
+        flex-basis: auto;
+    }
+}
